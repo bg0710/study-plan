@@ -92,67 +92,54 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261128-0900@bhargab-studyplan
+UID:20261128-1200-c@bhargab-studyplan
 DTSTAMP:20261126T000000Z
-DTSTART;TZID=Asia/Kolkata:20261128T090000
-DTEND;TZID=Asia/Kolkata:20261128T110000
-SUMMARY:GATE: Networks: basics, theorems
-DESCRIPTION:Notes first, then PYQs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:GATE: Networks: basics, theorems
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-1130@bhargab-studyplan
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Asia/Kolkata:20261128T113000
-DTEND;TZID=Asia/Kolkata:20261128T130000
-SUMMARY:HDLBits: Verilog Language: basics, vectors
+DTSTART;TZID=Asia/Kolkata:20261128T120000
+DTEND;TZID=Asia/Kolkata:20261128T150000
+SUMMARY:Power system PYQs
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:HDLBits: Verilog Language: basics, vectors
+DESCRIPTION:Power system PYQs
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261128-1500@bhargab-studyplan
+UID:20261128-1500-c@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261128T150000
 DTEND;TZID=Asia/Kolkata:20261128T170000
-SUMMARY:Build: First module: half/full adder + testbench
+SUMMARY:Bag packing
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Build: First module: half/full adder + testbench
+DESCRIPTION:Bag packing
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261128-1800@bhargab-studyplan
+UID:20261128-1800-c@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261128T180000
-DTEND;TZID=Asia/Kolkata:20261128T190000
-SUMMARY:Aptitude: Percentages | C: Arrays
+DTEND;TZID=Asia/Kolkata:20261128T210000
+SUMMARY:Phone + Mac setup
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Percentages | C: Arrays
+DESCRIPTION:Phone + Mac setup
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261128-2130@bhargab-studyplan
+UID:20261128-2200-c@bhargab-studyplan
 DTSTAMP:20261126T000000Z
-DTSTART;TZID=Asia/Kolkata:20261128T213000
-DTEND;TZID=Asia/Kolkata:20261128T214000
-SUMMARY:Daily log + push code to GitHub
+DTSTART;TZID=Asia/Kolkata:20261128T220000
+DTEND;TZID=Asia/Kolkata:20261129T020000
+SUMMARY:Verilog installation + get started
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Daily log + push code to GitHub
+DESCRIPTION:Verilog installation + get started
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -226,11 +213,11 @@ UID:20261130-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261130T180000
 DTEND;TZID=Asia/Kolkata:20261130T190000
-SUMMARY:Aptitude: Ratios & proportion | C: Strings
+SUMMARY:Aptitude: Percentages | C: Arrays
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Ratios & proportion | C: Strings
+DESCRIPTION:Aptitude: Percentages | C: Arrays
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -291,11 +278,11 @@ UID:20261201-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261201T180000
 DTEND;TZID=Asia/Kolkata:20261201T190000
-SUMMARY:Aptitude: Averages | C: Bit manipulation
+SUMMARY:Aptitude: Ratios & proportion | C: Strings
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Averages | C: Bit manipulation
+DESCRIPTION:Aptitude: Ratios & proportion | C: Strings
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -421,11 +408,11 @@ UID:20261203-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261203T180000
 DTEND;TZID=Asia/Kolkata:20261203T190000
-SUMMARY:Aptitude: Time & work | C: Structs & unions
+SUMMARY:Aptitude: Averages | C: Bit manipulation
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Time & work | C: Structs & unions
+DESCRIPTION:Aptitude: Averages | C: Bit manipulation
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -486,11 +473,11 @@ UID:20261204-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261204T180000
 DTEND;TZID=Asia/Kolkata:20261204T190000
-SUMMARY:Aptitude: Time, speed, distance | C: Memory layout
+SUMMARY:Aptitude: Time & work | C: Structs & unions
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Time, speed, distance | C: Memory layout
+DESCRIPTION:Aptitude: Time & work | C: Structs & unions
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -551,11 +538,11 @@ UID:20261205-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261205T180000
 DTEND;TZID=Asia/Kolkata:20261205T190000
-SUMMARY:Aptitude: Profit & loss | C: volatile & static
+SUMMARY:Aptitude: Time, speed, distance | C: Memory layout
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Profit & loss | C: volatile & static
+DESCRIPTION:Aptitude: Time, speed, distance | C: Memory layout
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -642,11 +629,11 @@ UID:20261207-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261207T180000
 DTEND;TZID=Asia/Kolkata:20261207T190000
-SUMMARY:Aptitude: SI & CI | C: Linked lists
+SUMMARY:Aptitude: Profit & loss | C: volatile & static
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: SI & CI | C: Linked lists
+DESCRIPTION:Aptitude: Profit & loss | C: volatile & static
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -707,11 +694,11 @@ UID:20261208-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261208T180000
 DTEND;TZID=Asia/Kolkata:20261208T190000
-SUMMARY:Aptitude: Permutations | C: Recursion
+SUMMARY:Aptitude: SI & CI | C: Linked lists
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Permutations | C: Recursion
+DESCRIPTION:Aptitude: SI & CI | C: Linked lists
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -772,11 +759,11 @@ UID:20261209-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261209T180000
 DTEND;TZID=Asia/Kolkata:20261209T190000
-SUMMARY:Aptitude: Probability | C: Macros & preprocessor
+SUMMARY:Aptitude: Permutations | C: Recursion
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Probability | C: Macros & preprocessor
+DESCRIPTION:Aptitude: Permutations | C: Recursion
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -837,11 +824,11 @@ UID:20261210-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261210T180000
 DTEND;TZID=Asia/Kolkata:20261210T190000
-SUMMARY:Aptitude: Logical reasoning | C: Pointers
+SUMMARY:Aptitude: Probability | C: Macros & preprocessor
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Logical reasoning | C: Pointers
+DESCRIPTION:Aptitude: Probability | C: Macros & preprocessor
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -902,11 +889,11 @@ UID:20261211-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261211T180000
 DTEND;TZID=Asia/Kolkata:20261211T190000
-SUMMARY:Aptitude: Data interpretation | C: Arrays
+SUMMARY:Aptitude: Logical reasoning | C: Pointers
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Data interpretation | C: Arrays
+DESCRIPTION:Aptitude: Logical reasoning | C: Pointers
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -967,11 +954,11 @@ UID:20261212-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261212T180000
 DTEND;TZID=Asia/Kolkata:20261212T190000
-SUMMARY:Aptitude: Number system | C: Strings
+SUMMARY:Aptitude: Data interpretation | C: Arrays
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Number system | C: Strings
+DESCRIPTION:Aptitude: Data interpretation | C: Arrays
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1058,11 +1045,11 @@ UID:20261214-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261214T180000
 DTEND;TZID=Asia/Kolkata:20261214T190000
-SUMMARY:Aptitude: Percentages | C: Bit manipulation
+SUMMARY:Aptitude: Number system | C: Strings
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Percentages | C: Bit manipulation
+DESCRIPTION:Aptitude: Number system | C: Strings
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1123,11 +1110,11 @@ UID:20261215-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261215T180000
 DTEND;TZID=Asia/Kolkata:20261215T190000
-SUMMARY:Aptitude: Ratios & proportion | C: Structs & unions
+SUMMARY:Aptitude: Percentages | C: Bit manipulation
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Ratios & proportion | C: Structs & unions
+DESCRIPTION:Aptitude: Percentages | C: Bit manipulation
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1188,11 +1175,11 @@ UID:20261216-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261216T180000
 DTEND;TZID=Asia/Kolkata:20261216T190000
-SUMMARY:Aptitude: Averages | C: Memory layout
+SUMMARY:Aptitude: Ratios & proportion | C: Structs & unions
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Averages | C: Memory layout
+DESCRIPTION:Aptitude: Ratios & proportion | C: Structs & unions
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1253,11 +1240,11 @@ UID:20261217-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261217T180000
 DTEND;TZID=Asia/Kolkata:20261217T190000
-SUMMARY:Aptitude: Time & work | C: volatile & static
+SUMMARY:Aptitude: Averages | C: Memory layout
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Time & work | C: volatile & static
+DESCRIPTION:Aptitude: Averages | C: Memory layout
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1318,11 +1305,11 @@ UID:20261218-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261218T180000
 DTEND;TZID=Asia/Kolkata:20261218T190000
-SUMMARY:Aptitude: Time, speed, distance | C: Linked lists
+SUMMARY:Aptitude: Time & work | C: volatile & static
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Time, speed, distance | C: Linked lists
+DESCRIPTION:Aptitude: Time & work | C: volatile & static
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1383,11 +1370,11 @@ UID:20261219-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261219T180000
 DTEND;TZID=Asia/Kolkata:20261219T190000
-SUMMARY:Aptitude: Profit & loss | C: Recursion
+SUMMARY:Aptitude: Time, speed, distance | C: Linked lists
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Profit & loss | C: Recursion
+DESCRIPTION:Aptitude: Time, speed, distance | C: Linked lists
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1474,11 +1461,11 @@ UID:20261221-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261221T180000
 DTEND;TZID=Asia/Kolkata:20261221T190000
-SUMMARY:Aptitude: SI & CI | C: Macros & preprocessor
+SUMMARY:Aptitude: Profit & loss | C: Recursion
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: SI & CI | C: Macros & preprocessor
+DESCRIPTION:Aptitude: Profit & loss | C: Recursion
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1539,11 +1526,11 @@ UID:20261222-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261222T180000
 DTEND;TZID=Asia/Kolkata:20261222T190000
-SUMMARY:Aptitude: Permutations | C: Pointers
+SUMMARY:Aptitude: SI & CI | C: Macros & preprocessor
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Permutations | C: Pointers
+DESCRIPTION:Aptitude: SI & CI | C: Macros & preprocessor
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1604,11 +1591,11 @@ UID:20261223-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261223T180000
 DTEND;TZID=Asia/Kolkata:20261223T190000
-SUMMARY:Aptitude: Probability | C: Arrays
+SUMMARY:Aptitude: Permutations | C: Pointers
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Probability | C: Arrays
+DESCRIPTION:Aptitude: Permutations | C: Pointers
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1669,11 +1656,11 @@ UID:20261224-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261224T180000
 DTEND;TZID=Asia/Kolkata:20261224T190000
-SUMMARY:Aptitude: Logical reasoning | C: Strings
+SUMMARY:Aptitude: Probability | C: Arrays
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Logical reasoning | C: Strings
+DESCRIPTION:Aptitude: Probability | C: Arrays
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1734,11 +1721,11 @@ UID:20261225-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261225T180000
 DTEND;TZID=Asia/Kolkata:20261225T190000
-SUMMARY:Aptitude: Data interpretation | C: Bit manipulation
+SUMMARY:Aptitude: Logical reasoning | C: Strings
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Data interpretation | C: Bit manipulation
+DESCRIPTION:Aptitude: Logical reasoning | C: Strings
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1799,11 +1786,11 @@ UID:20261226-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261226T180000
 DTEND;TZID=Asia/Kolkata:20261226T190000
-SUMMARY:Aptitude: Number system | C: Structs & unions
+SUMMARY:Aptitude: Data interpretation | C: Bit manipulation
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Number system | C: Structs & unions
+DESCRIPTION:Aptitude: Data interpretation | C: Bit manipulation
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1890,11 +1877,11 @@ UID:20261228-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261228T180000
 DTEND;TZID=Asia/Kolkata:20261228T190000
-SUMMARY:Aptitude: Percentages | C: Memory layout
+SUMMARY:Aptitude: Number system | C: Structs & unions
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Percentages | C: Memory layout
+DESCRIPTION:Aptitude: Number system | C: Structs & unions
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -1955,11 +1942,11 @@ UID:20261229-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261229T180000
 DTEND;TZID=Asia/Kolkata:20261229T190000
-SUMMARY:Aptitude: Ratios & proportion | C: volatile & static
+SUMMARY:Aptitude: Percentages | C: Memory layout
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Ratios & proportion | C: volatile & static
+DESCRIPTION:Aptitude: Percentages | C: Memory layout
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -2020,11 +2007,11 @@ UID:20261230-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261230T180000
 DTEND;TZID=Asia/Kolkata:20261230T190000
-SUMMARY:Aptitude: Averages | C: Linked lists
+SUMMARY:Aptitude: Ratios & proportion | C: volatile & static
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Averages | C: Linked lists
+DESCRIPTION:Aptitude: Ratios & proportion | C: volatile & static
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
@@ -2085,11 +2072,11 @@ UID:20261231-1800@bhargab-studyplan
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T180000
 DTEND;TZID=Asia/Kolkata:20261231T190000
-SUMMARY:Aptitude: Time & work | C: Recursion
+SUMMARY:Aptitude: Averages | C: Linked lists
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Aptitude: Time & work | C: Recursion
+DESCRIPTION:Aptitude: Averages | C: Linked lists
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT

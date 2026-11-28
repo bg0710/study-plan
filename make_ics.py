@@ -33,15 +33,26 @@ spi = ["SPI master: spec + timing diagram", "SPI master: modes (CPOL/CPHA)", "SP
        "SPI master: debug", "SPI master: slave model for loopback", "SPI loopback test",
        "SPI README + push to GitHub", "Clean up GitHub READMEs", "Clean up GitHub READMEs"]
 
-def ev(d, sh, sm, eh, em, title, desc=""):
+def ev(d, sh, sm, eh, em, title, desc="", tag=""):
     s = d.strftime("%Y%m%d")
+    e = (d + timedelta(days=1) if (eh, em) <= (sh, sm) else d).strftime("%Y%m%d")
     return "\r\n".join([
-        "BEGIN:VEVENT", f"UID:{s}-{sh:02d}{sm:02d}@bhargab-studyplan", "DTSTAMP:20261126T000000Z",
+        "BEGIN:VEVENT", f"UID:{s}-{sh:02d}{sm:02d}{tag}@bhargab-studyplan", "DTSTAMP:20261126T000000Z",
         f"DTSTART;TZID=Asia/Kolkata:{s}T{sh:02d}{sm:02d}00",
-        f"DTEND;TZID=Asia/Kolkata:{s}T{eh:02d}{em:02d}00",
+        f"DTEND;TZID=Asia/Kolkata:{e}T{eh:02d}{em:02d}00",
         f"SUMMARY:{title}", f"DESCRIPTION:{desc}",
         "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}", "TRIGGER:-PT5M", "END:VALARM",
         "END:VEVENT"])
+
+# One-off days that replace the normal routine
+custom_days = {
+    date(2026, 11, 28): [
+        (12, 0, 15, 0, "Power system PYQs"),
+        (15, 0, 17, 0, "Bag packing"),
+        (18, 0, 21, 0, "Phone + Mac setup"),
+        (22, 0, 2, 0, "Verilog installation + get started"),
+    ],
+}
 
 events = []
 d = date(2026, 11, 27)
@@ -63,6 +74,11 @@ while d <= end:
         k = (d - date(2026, 12, 21)).days
         gate, hdl = digital[k], "Continue (target 50% by Dec 31)"
         build = None if sunday else spi[min(build_i, len(spi) - 1)]
+    if d in custom_days:
+        for sh, sm, eh, em, title in custom_days[d]:
+            events.append(ev(d, sh, sm, eh, em, title, tag="-c"))
+        d += timedelta(days=1)
+        continue
     if d == date(2026, 11, 27):
         events.append(ev(d, 8, 45, 8, 55, "Text Sir to ask for a meeting before vacation"))
     events.append(ev(d, 9, 0, 11, 0, f"GATE: {gate}", "Notes first, then PYQs"))
