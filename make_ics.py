@@ -97,53 +97,7 @@ while d <= end:
     d += timedelta(days=1)
 
 # ---------------- Semester routine (Dec 21 2026 - Apr 30 2027) ----------------
-# Mon-Sat: classes till ~6 PM, study 6-10 PM. Sundays + holidays: full study day.
-pe = ["Devices: power diode, MOSFET, IGBT", "Devices: SiC & GaN, gate drivers", "Buck: steady state, CCM",
-      "Buck: DCM, ripple, L & C design", "Boost converter", "Buck-boost & Cuk", "Flyback converter",
-      "Forward & push-pull", "Full-bridge isolated DC-DC", "Dual active bridge (DAB)", "DAB: phase-shift control",
-      "LLC resonant converter", "1-ph inverter + sinusoidal PWM", "3-ph inverter + SPWM", "Space vector PWM",
-      "1-ph PFC boost rectifier", "3-ph active front end", "Averaged switch modelling", "State-space averaging",
-      "Small-signal transfer functions", "Voltage-mode control", "Peak/avg current-mode control",
-      "PI/Type-II/III compensator design (Bode)", "Digital control: discretization", "Sampling & PWM delay effects",
-      "dq / Clarke-Park transforms", "SRF-PLL", "Grid-tied inverter current control", "LCL filter design",
-      "Magnetics design basics", "Losses & thermal design", "EV charging standards (CCS, Bharat DC-001, IEC 61851)",
-      "V2G & bidirectional chargers", "BESS converters", "GFM vs GFL inverters (revise term paper)",
-      "Interview Qs: converters", "Interview Qs: control & PWM"]
-emb = ["Embedded C: pointers & arrays recap", "Embedded C: bit manipulation for registers", "volatile, const, static",
-       "Structs, unions, bitfields", "Memory layout: stack, heap, .data, .bss", "Fixed-point math (Q format)",
-       "MCU architecture basics", "TI C2000 overview + CCS setup", "C2000: GPIO", "C2000: clocks & PLL",
-       "C2000: timers", "Interrupts & ISRs (PIE)", "ePWM basics", "ePWM: dead-band", "ePWM: sync & phase shift",
-       "ADC basics", "ADC SOC triggered by ePWM", "UART (SCI)", "SPI", "I2C", "CAN basics", "DMA", "Watchdog",
-       "State machines in C", "PI controller in C (ISR)", "Measuring ISR timing", "RTOS: tasks & scheduling",
-       "RTOS: queues & semaphores", "Interview Qs: embedded C", "Interview Qs: MCU peripherals"]
-project = ["Charger architectures survey; agree topology with Sir", "Write specs: power, voltages, battery model",
-           "Simulink: PFC boost open loop", "Simulink: PFC current + voltage loops",
-           "Simulink: DC-DC stage (DAB) open loop", "Simulink: DAB phase-shift closed loop",
-           "Simulink: CC-CV charging control", "Simulink: integrate PFC + DC-DC", "Simulink: V2G / reverse power mode",
-           "Discretize controllers + fixed-point sim", "C2000: PWM generation on LaunchPad",
-           "C2000: ADC synced to ePWM", "C2000: PI loop in ISR (low-voltage test)",
-           "Low-voltage prototype: build + bring-up", "Low-voltage prototype: closed loop",
-           "Debug + collect results", "Debug + collect results", "Write-up, GitHub README, portfolio update",
-           "Report + slides"]
-hdl = ["HDLBits: FSMs", "HDLBits: FSMs", "HDLBits: FSMs", "HDLBits: building larger circuits",
-       "HDLBits: building larger circuits", "HDLBits: reading simulations", "HDLBits: writing testbenches",
-       "HDLBits: CS450", "HDLBits: finish remaining", "FIFO: spec + RTL", "FIFO: testbench", "FIFO: README + push",
-       "Digital design: setup/hold, metastability", "Digital design: CDC basics"]
-gate = ["Digital: combinational", "Digital: sequential & FSMs", "Digital: ADC/DAC, logic families",
-        "Control: block diagrams, signal flow", "Control: time response", "Control: stability, Routh",
-        "Control: root locus", "Control: Bode & Nyquist", "Control: compensators", "Control: state space",
-        "Machines: transformers", "Machines: DC machines", "Machines: induction motor", "Machines: synchronous machines",
-        "Power systems: line parameters", "Power systems: load flow", "Power systems: faults",
-        "Power systems: stability", "Power systems: protection", "Measurements: bridges & instruments",
-        "Networks: quick revision", "Signals: quick revision", "Analog: op-amps revision", "EM: basics"]
-cpp = ["learncpp: C++ vs C, references", "learncpp: classes & OOP", "learncpp: constructors, RAII",
-       "learncpp: STL vector, string", "learncpp: STL map, set, unordered_map", "learncpp: templates basics"]
-lc = ["arrays", "arrays", "two pointers", "sliding window", "hashing", "strings", "stack", "linked list",
-      "binary search", "recursion", "trees", "trees", "BFS/DFS", "heaps", "DP basics", "DP basics", "bit manipulation"]
-mocks = ["Aptitude", "Technical (EE core)"]
-
-def nxt(lst, k, rev="Revise"):
-    return lst[k] if k < len(lst) else f"{rev}: {lst[k % len(lst)]}"
+# Generic habit slots; topics live in the Study to-do list doc.
 
 # NITW Spring 2026-27 academic calendar
 holidays = {date(2026, 12, 25), date(2027, 1, 14), date(2027, 1, 26), date(2027, 2, 5), date(2027, 3, 5),
@@ -162,62 +116,42 @@ def within(d, r):
 
 start = date(2026, 12, 21)
 d, end = start, date(2027, 4, 30)
-c = dict(pe=0, emb=0, hdl=0, gate=0, cpp=0, lc=0, apt=0, mock=0, proj=0)
 
-def proj_title():
-    t = project[min(c["proj"] // 7, len(project) - 1)]
-    c["proj"] += 1
-    return f"Project: {t}"
+TODO = "Next unticked item in the Study to-do list doc: https://claude.ai/artifact/RwA3L7oPynQdMYiU2WjDHA"
+
+def slot(d, sh, sm, eh, em, title):
+    events.append(ev(d, sh, sm, eh, em, title, TODO))
 
 def full_day(d, sunday):
-    events.append(ev(d, 9, 0, 11, 0, f"Power electronics: {nxt(pe, c['pe'])}", "Theory + worked problems; one-page note"))
-    c["pe"] += 1
-    events.append(ev(d, 11, 30, 13, 0, proj_title()))
-    events.append(ev(d, 14, 30, 16, 0, f"EE fundamentals: {nxt(gate, c['gate'])}", "GATE notes + PYQs"))
-    c["gate"] += 1
+    slot(d, 9, 0, 11, 0, "Power electronics")
+    slot(d, 11, 30, 13, 0, "Project")
+    slot(d, 14, 30, 16, 0, "EE fundamentals")
     if sunday:
-        events.append(ev(d, 16, 30, 17, 30, f"Mock test: {mocks[c['mock'] % 2]}"))
-        c["mock"] += 1
+        events.append(ev(d, 16, 30, 17, 30, "Mock test"))
         events.append(ev(d, 18, 0, 19, 0, "Push project to GitHub + update portfolio"))
-        events.append(ev(d, 19, 0, 19, 20, "Weekly review: what's done, what slipped"))
+        events.append(ev(d, 19, 0, 19, 20, "Weekly review"))
     else:
-        events.append(ev(d, 16, 30, 17, 30, f"Embedded: {nxt(emb, c['emb'])}"))
-        c["emb"] += 1
-        events.append(ev(d, 18, 0, 18, 45, nxt(hdl, c["hdl"], "Digital revision")))
-        c["hdl"] += 1
-        events.append(ev(d, 19, 0, 19, 45, f"LeetCode: {lc[c['lc'] % len(lc)]} (1-2 problems)"))
-        c["lc"] += 1
+        slot(d, 16, 30, 17, 30, "Embedded")
+        slot(d, 18, 0, 18, 45, "Digital / Verilog")
+        slot(d, 19, 0, 19, 45, "C++ / LeetCode")
         events.append(ev(d, 21, 30, 21, 40, "Daily log + push code to GitHub"))
 
 def class_day(d, tt_wd, prep):
     mwf = tt_wd in (0, 2, 4)
-    if mwf:
-        events.append(ev(d, 18, 0, 19, 0, f"Power electronics: {nxt(pe, c['pe'])}"))
-        c["pe"] += 1
-    else:
-        events.append(ev(d, 18, 0, 19, 0, f"Embedded: {nxt(emb, c['emb'])}"))
-        c["emb"] += 1
-    events.append(ev(d, 19, 15, 20, 0, proj_title()))
+    slot(d, 18, 0, 19, 0, "Power electronics" if mwf else "Embedded")
+    slot(d, 19, 15, 20, 0, "Project")
     if prep:
-        events.append(ev(d, 20, 30, 21, 30, "Exam revision: semester courses", "Lecture notes + previous papers"))
+        events.append(ev(d, 20, 30, 21, 30, "Exam revision"))
     elif mwf:
-        events.append(ev(d, 20, 30, 21, 0, nxt(hdl, c["hdl"], "Digital revision")))
-        c["hdl"] += 1
-        if c["cpp"] < len(cpp):
-            events.append(ev(d, 21, 0, 21, 30, cpp[c["cpp"]]))
-            c["cpp"] += 1
-        else:
-            events.append(ev(d, 21, 0, 21, 30, f"LeetCode: {lc[c['lc'] % len(lc)]} (1-2 problems)"))
-            c["lc"] += 1
+        slot(d, 20, 30, 21, 0, "Digital / Verilog")
+        slot(d, 21, 0, 21, 30, "C++ / LeetCode")
     else:
-        events.append(ev(d, 20, 30, 21, 0, f"EE fundamentals: {nxt(gate, c['gate'])}"))
-        c["gate"] += 1
-        events.append(ev(d, 21, 0, 21, 30, f"Aptitude: {apt[c['apt'] % len(apt)]}"))
-        c["apt"] += 1
+        slot(d, 20, 30, 21, 0, "EE fundamentals")
+        slot(d, 21, 0, 21, 30, "Aptitude")
     events.append(ev(d, 21, 30, 21, 40, "Daily log + push code to GitHub"))
 
 def exam_day(d, which):
-    events.append(ev(d, 18, 0, 21, 30, f"{which} exam prep: next paper", "Revise notes, solve previous papers, sleep on time"))
+    events.append(ev(d, 18, 0, 21, 30, f"{which} exam prep"))
 
 while d <= end:
     wd = d.weekday()
